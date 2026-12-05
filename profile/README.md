@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://ada-school.org">
-    <img src="https://raw.githubusercontent.com/ada-school/.github/main/profile/assets/ada-banner.png" width="100%" alt="ADA School and ADA Nexus. The microcredentials platform for skill based education for the present and future of work. Winners of the Premios INGENIO 2026.">
+    <img src="https://raw.githubusercontent.com/ada-school/.github/main/profile/ada-banner.png" width="100%" alt="ADA School and ADA Nexus. The microcredentials platform for skill based education for the present and future of work. Winners of the Premios INGENIO 2026.">
   </a>
 </p>
 
@@ -42,7 +42,7 @@ ADA is two brands with one mission:
 
 <p align="center">
   <a href="https://ada-nexus.com">
-    <img src="https://raw.githubusercontent.com/ada-school/.github/main/profile/assets/ada-nexus-flow.png" width="100%" alt="ADA Nexus, how it works: Design, Operate, Evaluate, Certify, Report.">
+    <img src="https://raw.githubusercontent.com/ada-school/.github/main/profile/ada-nexus-flow.png" width="100%" alt="ADA Nexus, how it works: Design, Operate, Evaluate, Certify, Report.">
   </a>
 </p>
 
@@ -146,7 +146,7 @@ Whether you are a developer, an educator or a curious learner, **you are welcome
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ada-school/.github/main/profile/assets/ada-palette.png" width="100%" alt="Brand palette 2026: Índigo #1E2A6E, Turquesa #15B5C6 for ADA School, Jade #19B380 for ADA Nexus, Oro #E0A53C, Tinta #0A1124, Papel #F6F7FB.">
+  <img src="https://raw.githubusercontent.com/ada-school/.github/main/profile/ada-palette.png" width="100%" alt="Brand palette 2026: Índigo #1E2A6E, Turquesa #15B5C6 for ADA School, Jade #19B380 for ADA Nexus, Oro #E0A53C, Tinta #0A1124, Papel #F6F7FB.">
 </p>
 
 <p align="center">
